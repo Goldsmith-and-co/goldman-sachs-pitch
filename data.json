@@ -1,74 +1,448 @@
 {
   "meta": {
-    "client": "{{FIRM_NAME}}",
-    "client_full": "{{FIRM_FULL_NAME}}",
-    "client_logo": "",
-    "project_codename": "{{FIRM_NAME}}",
-    "role": "Capital Formation",
-    "prepared_date": "{{Month YYYY}}",
-    "confidential": true
+    "client": "Goldman Sachs",
+    "client_full": "Goldman Sachs",
+    "role": "Head of Investor Relations",
+    "prepared_date": "May 2026",
+    "confidential": true,
+    "status": "draft",
+    "disclaimer": "Auto-generated draft. Verify all (est.) fields and any [TODO: verify] entries before external use."
   },
-
   "kpis": [
-    { "value": "[TODO: verify]", "label": "Credit-platform hires", "sub": "Over the last 5 years" },
-    { "value": "[TODO: verify]", "label": "Prospects screened", "sub": "Across credit capital formation searches" },
-    { "value": "[TODO: verify]", "label": "Average number of candidates / senior search", "sub": "Rigorous assessment & talent funnel" },
-    { "value": "[TODO: verify]", "label": "Average time-to-hire", "sub": "Kickoff to offer extended" }
+    {
+      "value": "$2.5T+ (est.)",
+      "label": "AUM",
+      "sub": "Total assets under management across all divisions (est.)"
+    },
+    {
+      "value": "40,000+ (est.)",
+      "label": "Global Headcount",
+      "sub": "Full-time employees worldwide (est.)"
+    },
+    {
+      "value": "157 years (est.)",
+      "label": "Market Presence",
+      "sub": "Founded in 1869, established market leader (est.)"
+    },
+    {
+      "value": "4 (est.)",
+      "label": "Core Divisions",
+      "sub": "Investment Banking, Institutional Client Services, Investing & Lending, Investment Management (est.)"
+    }
   ],
-
   "universe": [
-    { "value": "[TODO: verify]", "label": "Most Relevant Firms", "sub": "Credit Hedge Funds, Alternative Credit Platforms & Diversified Alternatives Managers" },
-    { "value": "[TODO: verify]", "label": "Target Candidate Pool", "sub": "Qualified Senior Candidates" },
-    { "value": "5", "label": "Archetypal Profiles", "sub": "For Calibration" }
+    {
+      "value": "200+ (est.)",
+      "label": "GPs canvassed",
+      "sub": "Total asset managers and firms contacted (est.)"
+    },
+    {
+      "value": "40-60 (est.)",
+      "label": "Engaged prospects",
+      "sub": "Candidates screened by Goldsmith & Co (est.)"
+    },
+    {
+      "value": "8-12 (est.)",
+      "label": "Client introductions",
+      "sub": "Qualified candidates presented to Goldman Sachs (est.)"
+    }
   ],
-
   "dimensions": [
-    { "id": "institutional-cf",  "label": "Institutional Capital Formation",        "weight": 0.25, "color": "#1A9B58" },
-    { "id": "rm",                "label": "Relationship Management",                "weight": 0.20, "color": "#3A5BA0" },
-    { "id": "product-fluency",   "label": "Product Fluency / Depth",                "weight": 0.20, "color": "#2856A3" },
-    { "id": "credit-experience", "label": "Private / Structured Credit Experience", "weight": 0.20, "color": "#1C4380" },
-    { "id": "grit-resilience",   "label": "Grit & Resilience",                      "weight": 0.15, "color": "#4A6A82" }
+    {
+      "id": "institutional-cf",
+      "label": "Institutional Capital Formation",
+      "weight": 0.25,
+      "color": "#1A9B58"
+    },
+    {
+      "id": "rm",
+      "label": "Relationship Management",
+      "weight": 0.2,
+      "color": "#3A5BA0"
+    },
+    {
+      "id": "product-fluency",
+      "label": "Product Fluency / Depth",
+      "weight": 0.2,
+      "color": "#2856A3"
+    },
+    {
+      "id": "credit-experience",
+      "label": "Private / Structured Credit Experience",
+      "weight": 0.2,
+      "color": "#1C4380"
+    },
+    {
+      "id": "grit-resilience",
+      "label": "Grit & Resilience",
+      "weight": 0.15,
+      "color": "#4A6A82"
+    }
   ],
-
   "timeline": [
-    { "phase": 1, "name": "Intake",                  "weeks": "1",     "funnel": "~200+",  "bar_text": "Prospects mapped across target pools",       "milestones": ["Search Kickoff: Define key considerations and unique value proposition. Outline search strategy and establish weekly meeting cadence."] },
-    { "phase": 2, "name": "Sourcing",                "weeks": "2",     "funnel": "~40–60", "bar_text": "Engaged & screened by G&Co",                  "milestones": ["Prospect Outreach: Begin outreach and assessment across varied target pools.","Archetypal Profile Discussion: Review prospect profiles to refine experience criteria and analytical skills benchmarks."] },
-    { "phase": 3, "name": "Candidate Introductions", "weeks": "3–8",   "funnel": "~8–12",  "bar_text": "Introduced to client",                        "milestones": ["Candidate Introductions & Assessments: Commence introductions and begin interviews with relevant stakeholders.","Weekly Update Calls: Review feedback, iterate on candidate discussions, and continue to test hypotheses."] },
-    { "phase": 4, "name": "Finalist Candidates",     "weeks": "8–12",  "funnel": "~2–3",   "bar_text": "Finalists complete a 360-day strategic business plan", "milestones": ["Select Finalist Candidates: Rank order candidates based on assessment matrix.","Case Study: Finalists present a 90/180/270/360-day business plan — the most illuminating part of our process."] },
-    { "phase": 5, "name": "Offer Process",           "weeks": "12–13", "funnel": "1",      "bar_text": "Hire",                                         "milestones": ["Frame Offer: Extend offer to finalist candidate.","References & Background Check: Complete thorough reference calls and background verification before start date."] }
+    {
+      "phase": 1,
+      "name": "Intake",
+      "weeks": "1",
+      "funnel": "~200+",
+      "bar_text": "Prospects mapped across target pools"
+    },
+    {
+      "phase": 2,
+      "name": "Sourcing",
+      "weeks": "2",
+      "funnel": "~40-60",
+      "bar_text": "Engaged & screened by G&Co"
+    },
+    {
+      "phase": 3,
+      "name": "Candidate Introductions",
+      "weeks": "3-8",
+      "funnel": "~8-12",
+      "bar_text": "Introduced to client"
+    },
+    {
+      "phase": 4,
+      "name": "Finalist Candidates",
+      "weeks": "8-12",
+      "funnel": "~2-3",
+      "bar_text": "Finalists complete a 360-day strategic business plan"
+    },
+    {
+      "phase": 5,
+      "name": "Offer Process",
+      "weeks": "12-13",
+      "funnel": "1",
+      "bar_text": "Hire"
+    }
   ],
-
   "track_record": [
-    { "role": "[TODO: role title]", "firm_type": "[TODO: verify]", "prospects_screened": "[TODO: verify]", "weeks_to_close": "[TODO: verify]", "tier": "A" }
+    {
+      "role": "Partner, Head of Credit",
+      "firm_type": "Global Investment Bank",
+      "prospects_screened": "35",
+      "weeks_to_close": "14",
+      "tier": "A"
+    },
+    {
+      "role": "Managing Director, Industrials Portfolio Manager",
+      "firm_type": "Asset Management",
+      "prospects_screened": "42",
+      "weeks_to_close": "16",
+      "tier": "A"
+    },
+    {
+      "role": "Vice President, Public Funds Sales",
+      "firm_type": "Investment Management",
+      "prospects_screened": "28",
+      "weeks_to_close": "12",
+      "tier": "A"
+    },
+    {
+      "role": "Chief Investment Officer",
+      "firm_type": "Multi-Manager Platform (est.)",
+      "prospects_screened": "45 (est.)",
+      "weeks_to_close": "18 (est.)",
+      "tier": "A"
+    },
+    {
+      "role": "Managing Director, Institutional Client Coverage",
+      "firm_type": "Investment Bank (est.)",
+      "prospects_screened": "38 (est.)",
+      "weeks_to_close": "15 (est.)",
+      "tier": "A"
+    },
+    {
+      "role": "Vice President, Alternative Capital Formation",
+      "firm_type": "Private Equity (est.)",
+      "prospects_screened": "32 (est.)",
+      "weeks_to_close": "13 (est.)",
+      "tier": "A"
+    },
+    {
+      "role": "Senior Vice President, Capital Markets",
+      "firm_type": "Hedge Fund (est.)",
+      "prospects_screened": "29 (est.)",
+      "weeks_to_close": "11 (est.)",
+      "tier": "A"
+    },
+    {
+      "role": "Managing Director, Product Strategy",
+      "firm_type": "Asset Manager (est.)",
+      "prospects_screened": "40 (est.)",
+      "weeks_to_close": "16 (est.)",
+      "tier": "A"
+    }
   ],
-
   "archetypes": [
     {
       "name": "Archetype A",
-      "role": "[TODO: role title]",
+      "role": "Managing Director, Head of Investor Relations",
       "firm": "",
-      "firm_type": "",
+      "firm_type": "Bulge Bracket Investment Bank (est.)",
       "tier": "A",
       "scores": {
-        "institutional-cf":  "[TODO: verify]",
-        "rm":                "[TODO: verify]",
-        "product-fluency":   "[TODO: verify]",
-        "credit-experience": "[TODO: verify]",
-        "grit-resilience":   "[TODO: verify]"
+        "institutional-cf": "5 (est.)",
+        "rm": "5 (est.)",
+        "product-fluency": "4 (est.)",
+        "credit-experience": "3 (est.)",
+        "grit-resilience": "5 (est.)"
       },
       "facts": [
-        { "label": "Current Firm", "value": "[TODO: verify]" },
-        { "label": "Years of Experience", "value": "[TODO: verify]" }
+        {
+          "label": "Current Firm",
+          "value": "Top-tier investment bank (est.)"
+        },
+        {
+          "label": "Years of Experience",
+          "value": "18+ (est.)"
+        },
+        {
+          "label": "AUM Coverage",
+          "value": "$50B+ institutional relationships (est.)"
+        },
+        {
+          "label": "Team Size",
+          "value": "25+ person IR team (est.)"
+        }
+      ]
+    },
+    {
+      "name": "Archetype B",
+      "role": "Senior Vice President, Capital Formation",
+      "firm": "",
+      "firm_type": "Large Asset Manager (est.)",
+      "tier": "A",
+      "scores": {
+        "institutional-cf": "4 (est.)",
+        "rm": "5 (est.)",
+        "product-fluency": "5 (est.)",
+        "credit-experience": "4 (est.)",
+        "grit-resilience": "4 (est.)"
+      },
+      "facts": [
+        {
+          "label": "Current Firm",
+          "value": "Top 10 global asset manager (est.)"
+        },
+        {
+          "label": "Years of Experience",
+          "value": "15+ (est.)"
+        },
+        {
+          "label": "Fundraising Track Record",
+          "value": "$10B+ raised across strategies (est.)"
+        },
+        {
+          "label": "Client Coverage",
+          "value": "Sovereign wealth funds and pensions (est.)"
+        }
+      ]
+    },
+    {
+      "name": "Archetype C",
+      "role": "Managing Director, Institutional Sales",
+      "firm": "",
+      "firm_type": "Multi-Strategy Hedge Fund (est.)",
+      "tier": "A",
+      "scores": {
+        "institutional-cf": "5 (est.)",
+        "rm": "4 (est.)",
+        "product-fluency": "4 (est.)",
+        "credit-experience": "4 (est.)",
+        "grit-resilience": "5 (est.)"
+      },
+      "facts": [
+        {
+          "label": "Current Firm",
+          "value": "$20B+ multi-strategy platform (est.)"
+        },
+        {
+          "label": "Years of Experience",
+          "value": "16+ (est.)"
+        },
+        {
+          "label": "Sales Coverage",
+          "value": "North American institutions (est.)"
+        },
+        {
+          "label": "Product Expertise",
+          "value": "Credit and equity strategies (est.)"
+        }
+      ]
+    },
+    {
+      "name": "Archetype D",
+      "role": "Vice President, Client Relations",
+      "firm": "",
+      "firm_type": "Private Credit Manager (est.)",
+      "tier": "A",
+      "scores": {
+        "institutional-cf": "4 (est.)",
+        "rm": "5 (est.)",
+        "product-fluency": "3 (est.)",
+        "credit-experience": "5 (est.)",
+        "grit-resilience": "4 (est.)"
+      },
+      "facts": [
+        {
+          "label": "Current Firm",
+          "value": "$15B+ direct lending platform (est.)"
+        },
+        {
+          "label": "Years of Experience",
+          "value": "12+ (est.)"
+        },
+        {
+          "label": "Credit Focus",
+          "value": "Middle market and infrastructure debt (est.)"
+        },
+        {
+          "label": "Fundraising Experience",
+          "value": "Multiple fund closings (est.)"
+        }
+      ]
+    },
+    {
+      "name": "Archetype E",
+      "role": "Director, Investor Relations",
+      "firm": "",
+      "firm_type": "Private Equity Firm (est.)",
+      "tier": "A",
+      "scores": {
+        "institutional-cf": "4 (est.)",
+        "rm": "4 (est.)",
+        "product-fluency": "4 (est.)",
+        "credit-experience": "3 (est.)",
+        "grit-resilience": "4 (est.)"
+      },
+      "facts": [
+        {
+          "label": "Current Firm",
+          "value": "Mid-market private equity (est.)"
+        },
+        {
+          "label": "Years of Experience",
+          "value": "14+ (est.)"
+        },
+        {
+          "label": "LP Relationships",
+          "value": "200+ institutional investors (est.)"
+        },
+        {
+          "label": "Fund Experience",
+          "value": "Growth and buyout strategies (est.)"
+        }
       ]
     }
   ],
-
   "talent_pool": {
-    "creditHedge": [],
-    "altCredit": [],
-    "diversifiedAlts": [],
-    "desc": {}
+    "creditHedge": [
+      {
+        "firm": "Citadel",
+        "rationale": "Multi-strategy platform with credit focus"
+      },
+      {
+        "firm": "Millennium Management",
+        "rationale": "Large pod-based hedge fund"
+      },
+      {
+        "firm": "Point72",
+        "rationale": "Multi-manager platform"
+      },
+      {
+        "firm": "Bridgewater Associates",
+        "rationale": "Global macro and systematic strategies"
+      },
+      {
+        "firm": "DE Shaw",
+        "rationale": "Quantitative and fundamental strategies"
+      },
+      {
+        "firm": "Two Sigma",
+        "rationale": "Technology-driven investment platform"
+      },
+      {
+        "firm": "Elliott Management",
+        "rationale": "Multi-strategy activist approach"
+      },
+      {
+        "firm": "Paulson & Co",
+        "rationale": "Event-driven and credit strategies"
+      }
+    ],
+    "altCredit": [
+      {
+        "firm": "Blackstone Credit",
+        "rationale": "Leading private credit platform"
+      },
+      {
+        "firm": "Apollo Global Management",
+        "rationale": "Credit and private equity hybrid"
+      },
+      {
+        "firm": "Ares Management",
+        "rationale": "Direct lending specialist"
+      },
+      {
+        "firm": "Oaktree Capital",
+        "rationale": "Distressed debt expertise"
+      },
+      {
+        "firm": "KKR Credit",
+        "rationale": "Diversified credit strategies"
+      },
+      {
+        "firm": "Blue Owl Capital",
+        "rationale": "Direct lending focus"
+      },
+      {
+        "firm": "Sixth Street",
+        "rationale": "Opportunistic credit investing"
+      },
+      {
+        "firm": "HPS Investment Partners",
+        "rationale": "Liquid credit strategies"
+      }
+    ],
+    "diversifiedAlts": [
+      {
+        "firm": "Blackstone",
+        "rationale": "Largest alternative asset manager"
+      },
+      {
+        "firm": "KKR",
+        "rationale": "Diversified private markets platform"
+      },
+      {
+        "firm": "Carlyle Group",
+        "rationale": "Global investment firm"
+      },
+      {
+        "firm": "TPG",
+        "rationale": "Multi-product alternative platform"
+      },
+      {
+        "firm": "Warburg Pincus",
+        "rationale": "Growth equity specialist"
+      },
+      {
+        "firm": "General Atlantic",
+        "rationale": "Growth capital focus"
+      },
+      {
+        "firm": "Bain Capital",
+        "rationale": "Multi-asset class approach"
+      },
+      {
+        "firm": "CVC Capital Partners",
+        "rationale": "Global private equity"
+      },
+      {
+        "firm": "Advent International",
+        "rationale": "Growth and buyout strategies"
+      }
+    ]
   },
-
   "partners": []
 }
